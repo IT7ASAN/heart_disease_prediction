@@ -1,0 +1,610 @@
+[
+  {
+    "id": 1,
+    "timestamp": "2025-12-24T14:36:01.647040",
+    "patient_data": {
+      "patient_name": "حسن",
+      "age": 50,
+      "blood_pressure": 120,
+      "cholesterol": 400,
+      "heart_rate": 75,
+      "blood_sugar": 100,
+      "chest_pain": 0,
+      "exercise_angina": 0,
+      "st_depression": 0.0,
+      "vessels_colored": 0,
+      "thalassemia": 0
+    },
+    "prediction": {
+      "final_prediction": 0,
+      "avg_probability": 0.11522337989800142,
+      "risk_level": "Low Risk",
+      "risk_factors": [
+        "High cholesterol (400 mg/dL)"
+      ],
+      "all_predictions": {
+        "LogisticRegression": {
+          "prediction": 0,
+          "probability": 0.13103650557615779,
+          "confidence": "High"
+        },
+        "RandomForest": {
+          "prediction": 0,
+          "probability": 0.1993611122858835,
+          "confidence": "High"
+        },
+        "GradientBoosting": {
+          "prediction": 0,
+          "probability": 0.015272521831963023,
+          "confidence": "High"
+        }
+      }
+    },
+    "medical_record": {
+      "created_at": "2025-12-24 14:36:01",
+      "updated_at": "2025-12-24 14:36:01"
+    }
+  },
+  {
+    "id": 2,
+    "timestamp": "2025-12-24T18:00:13.973750",
+    "patient_data": {
+      "patient_name": "ازهر",
+      "age": 50,
+      "blood_pressure": 120,
+      "cholesterol": 200,
+      "heart_rate": 75,
+      "blood_sugar": 100,
+      "chest_pain": 0,
+      "exercise_angina": 0,
+      "st_depression": 0.0,
+      "vessels_colored": 0,
+      "thalassemia": 0
+    },
+    "prediction": {
+      "final_prediction": 0,
+      "avg_probability": 0.006107189963901159,
+      "risk_level": "Low Risk",
+      "risk_factors": [],
+      "all_predictions": {
+        "LogisticRegression": {
+          "prediction": 0,
+          "probability": 0.0021881264452339776,
+          "confidence": "High"
+        },
+        "RandomForest": {
+          "prediction": 0,
+          "probability": 0.015428571428571429,
+          "confidence": "High"
+        },
+        "GradientBoosting": {
+          "prediction": 0,
+          "probability": 0.0007048720178980689,
+          "confidence": "High"
+        }
+      }
+    },
+    "medical_record": {
+      "created_at": "2025-12-24 18:00:13",
+      "updated_at": "2025-12-24 18:00:13"
+    }
+  },
+  {
+    "id": 3,
+    "timestamp": "2025-12-24T21:36:26.230539",
+    "patient_data": {
+      "patient_name": "محمد",
+      "age": 30,
+      "blood_pressure": 190,
+      "cholesterol": 300,
+      "heart_rate": 110,
+      "blood_sugar": 100,
+      "chest_pain": 1,
+      "exercise_angina": 1,
+      "st_depression": 0.4,
+      "vessels_colored": 0,
+      "thalassemia": 0
+    },
+    "prediction": {
+      "final_prediction": 1,
+      "avg_probability": 0.6371477784711462,
+      "risk_level": "Medium Risk",
+      "risk_factors": [
+        "High blood pressure (190 mmHg)",
+        "High cholesterol (300 mg/dL)",
+        "High heart rate (110 bpm)",
+        "Exercise-induced angina"
+      ],
+      "all_predictions": {
+        "LogisticRegression": {
+          "prediction": 1,
+          "probability": 0.7330203436180253,
+          "confidence": "Medium"
+        },
+        "RandomForest": {
+          "prediction": 1,
+          "probability": 0.6210011339838328,
+          "confidence": "Medium"
+        },
+        "GradientBoosting": {
+          "prediction": 1,
+          "probability": 0.5574218578115807,
+          "confidence": "Low"
+        }
+      }
+    },
+    "medical_record": {
+      "created_at": "2025-12-24 21:36:26",
+      "updated_at": "2025-12-24 21:36:26"
+    }
+  },
+  {
+    "id": 4,
+    "timestamp": "2026-01-08T18:03:23.461916",
+    "patient_data": {
+      "patient_name": "Ahmed Ali",
+      "age": 30,
+      "blood_pressure": 120,
+      "cholesterol": 180,
+      "heart_rate": 70,
+      "blood_sugar": 95,
+      "chest_pain": 0,
+      "exercise_angina": 0,
+      "st_depression": 0.0,
+      "vessels_colored": 0,
+      "thalassemia": 0,
+      "BMI": 22.5,
+      "smoking_status": 0
+    },
+    "prediction": {
+      "final_prediction": 0,
+      "avg_probability": 0.08662795410560381,
+      "risk_level": "🟢 VERY LOW RISK (<30%)",
+      "risk_factors": [],
+      "all_predictions": {
+        "LogisticRegression": {
+          "prediction": 0,
+          "probability": 0.06122807312295379,
+          "confidence": "High"
+        },
+        "RandomForest": {
+          "prediction": 0,
+          "probability": 0.07,
+          "confidence": "High"
+        },
+        "GradientBoosting": {
+          "prediction": 0,
+          "probability": 0.0543245144262086,
+          "confidence": "High"
+        },
+        "XGBoost": {
+          "prediction": 0,
+          "probability": 0.16095922887325287,
+          "confidence": "High"
+        }
+      }
+    },
+    "medical_record": {
+      "created_at": "2026-01-08 18:03:23",
+      "updated_at": "2026-01-08 18:03:23"
+    }
+  },
+  {
+    "id": 5,
+    "timestamp": "2026-01-08T18:03:23.877367",
+    "patient_data": {
+      "patient_name": "Fatima Mohammed",
+      "age": 50,
+      "blood_pressure": 135,
+      "cholesterol": 220,
+      "heart_rate": 78,
+      "blood_sugar": 110,
+      "chest_pain": 0,
+      "exercise_angina": 0,
+      "st_depression": 0.5,
+      "vessels_colored": 0,
+      "thalassemia": 0,
+      "BMI": 27.0,
+      "smoking_status": 1
+    },
+    "prediction": {
+      "final_prediction": 0,
+      "avg_probability": 0.08040912949431692,
+      "risk_level": "🟢 VERY LOW RISK (<30%)",
+      "risk_factors": [
+        "📊 OVERALL RISK SCORE: 6/39 (15.4%)",
+        "🟡 Age > 45 years (50) - MILD RISK",
+        "🟡 Elevated Blood Pressure (135 mmHg) - MILD",
+        "🟡 Borderline Cholesterol (220 mg/dL) - MILD",
+        "🟡 Overweight (27.0) - MILD",
+        "🟡 History of Smoking - MILD RISK",
+        "🟡 Minor ST Depression (0.5 mm) - MILD"
+      ],
+      "all_predictions": {
+        "LogisticRegression": {
+          "prediction": 0,
+          "probability": 0.17418919547547887,
+          "confidence": "High"
+        },
+        "RandomForest": {
+          "prediction": 0,
+          "probability": 0.078,
+          "confidence": "High"
+        },
+        "GradientBoosting": {
+          "prediction": 0,
+          "probability": 0.03971797110045975,
+          "confidence": "High"
+        },
+        "XGBoost": {
+          "prediction": 0,
+          "probability": 0.02972935140132904,
+          "confidence": "High"
+        }
+      }
+    },
+    "medical_record": {
+      "created_at": "2026-01-08 18:03:23",
+      "updated_at": "2026-01-08 18:03:23"
+    }
+  },
+  {
+    "id": 6,
+    "timestamp": "2026-01-08T18:03:24.689049",
+    "patient_data": {
+      "patient_name": "Noor Saleh",
+      "age": 55,
+      "blood_pressure": 145,
+      "cholesterol": 200,
+      "heart_rate": 85,
+      "blood_sugar": 140,
+      "chest_pain": 1,
+      "exercise_angina": 0,
+      "st_depression": 1.2,
+      "vessels_colored": 1,
+      "thalassemia": 1,
+      "BMI": 29.0,
+      "smoking_status": 2
+    },
+    "prediction": {
+      "final_prediction": 0,
+      "avg_probability": 0.41659821337751274,
+      "risk_level": "🟡 MILD RISK (40-50%)",
+      "risk_factors": [
+        "📊 OVERALL RISK SCORE: 14/39 (35.9%)",
+        "🟡 Age > 45 years (55) - MILD RISK",
+        "🔴 Stage 1 Hypertension (145 mmHg) - MAJOR RISK",
+        "🟡 Borderline Cholesterol (200 mg/dL) - MILD",
+        "🟡 Overweight (29.0) - MILD",
+        "🔴 Active Smoking - MAJOR RISK",
+        "🔴 Elevated Blood Sugar (140 mg/dL) - MAJOR RISK",
+        "🟡 Chest Pain Reported - MILD",
+        "🔴 ST Segment Depression (1.2 mm) - MAJOR RISK",
+        "🟡 1 Coronary Vessel Affected - MILD"
+      ],
+      "all_predictions": {
+        "LogisticRegression": {
+          "prediction": 1,
+          "probability": 0.5736641104842274,
+          "confidence": "Low"
+        },
+        "RandomForest": {
+          "prediction": 0,
+          "probability": 0.412,
+          "confidence": "Low"
+        },
+        "GradientBoosting": {
+          "prediction": 0,
+          "probability": 0.2771177088709316,
+          "confidence": "Medium"
+        },
+        "XGBoost": {
+          "prediction": 0,
+          "probability": 0.40361103415489197,
+          "confidence": "Low"
+        }
+      }
+    },
+    "medical_record": {
+      "created_at": "2026-01-08 18:03:24",
+      "updated_at": "2026-01-08 18:03:24"
+    }
+  },
+  {
+    "id": 7,
+    "timestamp": "2026-01-08T20:53:48.133061",
+    "patient_data": {
+      "patient_name": "محمد باقر",
+      "age": 70,
+      "blood_pressure": 180,
+      "cholesterol": 200,
+      "heart_rate": 130,
+      "blood_sugar": 250,
+      "chest_pain": 0,
+      "exercise_angina": 1,
+      "st_depression": 6.0,
+      "vessels_colored": 0,
+      "thalassemia": 1,
+      "BMI": 50.0,
+      "smoking_status": 2
+    },
+    "prediction": {
+      "final_prediction": 0,
+      "avg_probability": 0.4955399106356812,
+      "risk_level": "🟡 MILD RISK (40-50%)",
+      "risk_factors": [
+        "📊 OVERALL RISK SCORE: 24/36 (66.7%)",
+        "🔴 Advanced age (70 years) - MAJOR RISK",
+        "🔴 Stage 2 Hypertension (180 mmHg) - SEVERE",
+        "🟡 Borderline Cholesterol (200 mg/dL) - MILD",
+        "🔴 Obesity Class II (50.0) - SEVERE",
+        "🔴 Active Smoking - MAJOR RISK",
+        "🔴 Severe Hyperglycemia (250 mg/dL) - SEVERE",
+        "🟠 Tachycardia (130 bpm) - MODERATE",
+        "🔴 Exercise-Induced Angina - MAJOR RISK",
+        "🔴 Significant ST Depression (6.0 mm) - SEVERE"
+      ],
+      "all_predictions": {
+        "LogisticRegression": {
+          "prediction": 1,
+          "probability": 0.999080653754605,
+          "confidence": "High"
+        },
+        "RandomForest": {
+          "prediction": 0,
+          "probability": 0.31,
+          "confidence": "Medium"
+        },
+        "GradientBoosting": {
+          "prediction": 0,
+          "probability": 0.2777501690363804,
+          "confidence": "Medium"
+        },
+        "XGBoost": {
+          "prediction": 0,
+          "probability": 0.3953288197517395,
+          "confidence": "Medium"
+        }
+      }
+    },
+    "medical_record": {
+      "created_at": "2026-01-08 20:53:48",
+      "updated_at": "2026-01-08 20:53:48"
+    }
+  },
+  {
+    "id": 8,
+    "timestamp": "2026-01-08T21:00:54.096072",
+    "patient_data": {
+      "patient_name": "محمد باقر علاء",
+      "age": 50,
+      "blood_pressure": 120,
+      "cholesterol": 200,
+      "heart_rate": 75,
+      "blood_sugar": 100,
+      "chest_pain": 0,
+      "exercise_angina": 0,
+      "st_depression": 0.0,
+      "vessels_colored": 0,
+      "thalassemia": 0,
+      "BMI": 25.0,
+      "smoking_status": 0
+    },
+    "prediction": {
+      "final_prediction": 0,
+      "avg_probability": 0.007217762150792603,
+      "risk_level": "🟢 VERY LOW RISK (<30%)",
+      "risk_factors": [
+        "📊 OVERALL RISK SCORE: 3/36 (8.3%)",
+        "🟡 Age > 45 years (50) - MILD RISK",
+        "🟡 Borderline Cholesterol (200 mg/dL) - MILD",
+        "🟡 Overweight (25.0) - MILD"
+      ],
+      "all_predictions": {
+        "LogisticRegression": {
+          "prediction": 0,
+          "probability": 0.02050535797991243,
+          "confidence": "High"
+        },
+        "RandomForest": {
+          "prediction": 0,
+          "probability": 0.008,
+          "confidence": "High"
+        },
+        "GradientBoosting": {
+          "prediction": 0,
+          "probability": 0.0001263508788186337,
+          "confidence": "High"
+        },
+        "XGBoost": {
+          "prediction": 0,
+          "probability": 0.00023933974443934858,
+          "confidence": "High"
+        }
+      }
+    },
+    "medical_record": {
+      "created_at": "2026-01-08 21:00:54",
+      "updated_at": "2026-01-08 21:00:54"
+    }
+  },
+  {
+    "id": 9,
+    "timestamp": "2026-01-08T21:02:33.401988",
+    "patient_data": {
+      "patient_name": "محمد باقر علاء",
+      "age": 75,
+      "blood_pressure": 80,
+      "cholesterol": 400,
+      "heart_rate": 40,
+      "blood_sugar": 100,
+      "chest_pain": 0,
+      "exercise_angina": 0,
+      "st_depression": 0.9,
+      "vessels_colored": 0,
+      "thalassemia": 0,
+      "BMI": 25.0,
+      "smoking_status": 2
+    },
+    "prediction": {
+      "final_prediction": 0,
+      "avg_probability": 0.06705242340793481,
+      "risk_level": "🟢 VERY LOW RISK (<30%)",
+      "risk_factors": [
+        "📊 OVERALL RISK SCORE: 12/36 (33.3%)",
+        "🔴 Advanced age (75 years) - MAJOR RISK",
+        "🔴 Severe Hypercholesterolemia (400 mg/dL) - SEVERE",
+        "🟡 Overweight (25.0) - MILD",
+        "🔴 Active Smoking - MAJOR RISK",
+        "🟡 Bradycardia (40 bpm) - MILD",
+        "🟡 Minor ST Depression (0.9 mm) - MILD"
+      ],
+      "all_predictions": {
+        "LogisticRegression": {
+          "prediction": 0,
+          "probability": 0.039310044289133685,
+          "confidence": "High"
+        },
+        "RandomForest": {
+          "prediction": 0,
+          "probability": 0.228,
+          "confidence": "Medium"
+        },
+        "GradientBoosting": {
+          "prediction": 0,
+          "probability": 2.4836278604051885e-05,
+          "confidence": "High"
+        },
+        "XGBoost": {
+          "prediction": 0,
+          "probability": 0.0008748130640015006,
+          "confidence": "High"
+        }
+      }
+    },
+    "medical_record": {
+      "created_at": "2026-01-08 21:02:33",
+      "updated_at": "2026-01-08 21:02:33"
+    }
+  },
+  {
+    "id": 10,
+    "timestamp": "2026-01-08T21:02:36.597516",
+    "patient_data": {
+      "patient_name": "محمد باقر علاء",
+      "age": 75,
+      "blood_pressure": 80,
+      "cholesterol": 400,
+      "heart_rate": 40,
+      "blood_sugar": 100,
+      "chest_pain": 0,
+      "exercise_angina": 0,
+      "st_depression": 0.9,
+      "vessels_colored": 0,
+      "thalassemia": 0,
+      "BMI": 25.0,
+      "smoking_status": 2
+    },
+    "prediction": {
+      "final_prediction": 0,
+      "avg_probability": 0.06705242340793481,
+      "risk_level": "🟢 VERY LOW RISK (<30%)",
+      "risk_factors": [
+        "📊 OVERALL RISK SCORE: 12/36 (33.3%)",
+        "🔴 Advanced age (75 years) - MAJOR RISK",
+        "🔴 Severe Hypercholesterolemia (400 mg/dL) - SEVERE",
+        "🟡 Overweight (25.0) - MILD",
+        "🔴 Active Smoking - MAJOR RISK",
+        "🟡 Bradycardia (40 bpm) - MILD",
+        "🟡 Minor ST Depression (0.9 mm) - MILD"
+      ],
+      "all_predictions": {
+        "LogisticRegression": {
+          "prediction": 0,
+          "probability": 0.039310044289133685,
+          "confidence": "High"
+        },
+        "RandomForest": {
+          "prediction": 0,
+          "probability": 0.228,
+          "confidence": "Medium"
+        },
+        "GradientBoosting": {
+          "prediction": 0,
+          "probability": 2.4836278604051885e-05,
+          "confidence": "High"
+        },
+        "XGBoost": {
+          "prediction": 0,
+          "probability": 0.0008748130640015006,
+          "confidence": "High"
+        }
+      }
+    },
+    "medical_record": {
+      "created_at": "2026-01-08 21:02:36",
+      "updated_at": "2026-01-08 21:02:36"
+    }
+  },
+  {
+    "id": 11,
+    "timestamp": "2026-01-08T21:08:46.929965",
+    "patient_data": {
+      "patient_name": "حسن علاء",
+      "age": 58,
+      "blood_pressure": 155,
+      "cholesterol": 265,
+      "heart_rate": 98,
+      "blood_sugar": 165,
+      "chest_pain": 3,
+      "exercise_angina": 0,
+      "st_depression": 2.3,
+      "vessels_colored": 0,
+      "thalassemia": 1,
+      "BMI": 31.800000000000097,
+      "smoking_status": 2
+    },
+    "prediction": {
+      "final_prediction": 1,
+      "avg_probability": 0.993444365470662,
+      "risk_level": "🔴 VERY HIGH RISK (>=80%)",
+      "risk_factors": [
+        "📊 OVERALL RISK SCORE: 18/36 (50.0%)",
+        "🟠 Age > 55 years (58) - MODERATE RISK",
+        "🔴 Stage 1 Hypertension (155 mmHg) - MAJOR RISK",
+        "🔴 High Cholesterol (265 mg/dL) - MAJOR RISK",
+        "🔴 Obesity Class I (31.8) - MAJOR RISK",
+        "🔴 Active Smoking - MAJOR RISK",
+        "🔴 Elevated Blood Sugar (165 mg/dL) - MAJOR RISK",
+        "🔴 Typical Angina Pectoris - SEVERE",
+        "🔴 ST Segment Depression (2.3 mm) - MAJOR RISK"
+      ],
+      "all_predictions": {
+        "LogisticRegression": {
+          "prediction": 1,
+          "probability": 0.9965821432794747,
+          "confidence": "High"
+        },
+        "RandomForest": {
+          "prediction": 1,
+          "probability": 0.986,
+          "confidence": "High"
+        },
+        "GradientBoosting": {
+          "prediction": 1,
+          "probability": 0.9988777612682732,
+          "confidence": "High"
+        },
+        "XGBoost": {
+          "prediction": 1,
+          "probability": 0.9923175573348999,
+          "confidence": "High"
+        }
+      }
+    },
+    "medical_record": {
+      "created_at": "2026-01-08 21:08:46",
+      "updated_at": "2026-01-08 21:08:46"
+    }
+  }
+]

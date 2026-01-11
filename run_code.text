@@ -1,0 +1,12 @@
+```bash
+# تدريب النماذج (تم بالفعل)
+python train_models.py
+
+# اختبار النظام
+python test_system.py
+
+# تشغيل الواجهة
+python main.py
+# أو
+streamlit run ui/app.py
+```
